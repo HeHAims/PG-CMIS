@@ -1,5 +1,4 @@
 # CMIS: Security for AI
-copilot/cmi-screening-for-ai
 CMIS screens every request **before** an AI model acts on it. Like airport security, it helps keep people safe without treating everyone as a threat.
 
 ## How it works
