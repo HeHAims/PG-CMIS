@@ -1,16 +1,19 @@
-# Introduction to GitHub
+# CMIS: Security for AI
+CMIS screens every request **before** an AI model acts on it. Like airport security, it helps keep people safe without treating everyone as a threat.
 
-<img src="https://octodex.github.com/images/Professortocat_v2.png" align="right" height="200px" />
+## How it works
 
-Hey HeHAims!
+Each request is assessed before it reaches the model:
 
-Mona here. I'm done preparing your exercise. Hope you enjoy! 💚
+- **Pass** — routine requests continue to the AI.
+- **Stop** — dangerous requests are blocked.
+- **Human review** — unclear requests go to a person for a second look.
 
-Remember, it's self-paced so feel free to take a break! ☕️
+Most requests pass. Human review is there for the uncertain cases, not as a barrier to ordinary use.
 
-[![](https://img.shields.io/badge/Go%20to%20Exercise-%E2%86%92-1f883d?style=for-the-badge&logo=github&labelColor=197935)](https://github.com/HeHAims/PG-CMIS/issues/2)
+## Built to outlast model changes
 
----
+Companies will change AI models over time. CMIS screens requests at the point before the AI acts, so its safety role stays the same when the model changes.
 
-&copy; 2025 GitHub &bull; [Code of Conduct](https://www.contributor-covenant.org/version/2/1/code_of_conduct/code_of_conduct.md) &bull; [MIT License](https://gh.io/mit)
+**Before, not after. Most pass. People review the unclear cases.**
 
