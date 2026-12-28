@@ -1,19 +1,37 @@
-# CMIS: Security for AI
-CMIS screens every request **before** an AI model acts on it. Like airport security, it helps keep people safe without treating everyone as a threat.
+<div align="center">
 
-## How it works
+# 🎉 Congratulations HeHAims! 🎉
 
-Each request is assessed before it reaches the model:
+<img src="https://octodex.github.com/images/welcometocat.png" height="200px" />
 
-- **Pass** — routine requests continue to the AI.
-- **Stop** — dangerous requests are blocked.
-- **Human review** — unclear requests go to a person for a second look.
+### 🌟 You've successfully completed the exercise! 🌟
 
-Most requests pass. Human review is there for the uncertain cases, not as a barrier to ordinary use.
+## 🚀 Share Your Success!
 
-## Built to outlast model changes
+**Show off your new skills and inspire others!**
 
-Companies will change AI models over time. CMIS screens requests at the point before the AI acts, so its safety role stays the same when the model changes.
+<a href="https://twitter.com/intent/tweet?text=I%20just%20completed%20the%20%22Introduction%20to%20GitHub%22%20GitHub%20Skills%20hands-on%20exercise!%20%F0%9F%8E%89%0A%0Ahttps%3A%2F%2Fgithub.com%2FHeHAims%2FPG-CMIS%0A%0A%23GitHubSkills%20%23OpenSource%20%23GitHubLearn" target="_blank" rel="noopener noreferrer">
+  <img src="https://img.shields.io/badge/Share%20on%20X-1da1f2?style=for-the-badge&logo=x&logoColor=white" alt="Share on X" />
+</a>
+<a href="https://bsky.app/intent/compose?text=I%20just%20completed%20the%20%22Introduction%20to%20GitHub%22%20GitHub%20Skills%20hands-on%20exercise!%20%F0%9F%8E%89%0A%0Ahttps%3A%2F%2Fgithub.com%2FHeHAims%2FPG-CMIS%0A%0A%23GitHubSkills%20%23OpenSource%20%23GitHubLearn" target="_blank" rel="noopener noreferrer">
+  <img src="https://img.shields.io/badge/Share%20on%20Bluesky-0085ff?style=for-the-badge&logo=bluesky&logoColor=white" alt="Share on Bluesky" />
+</a>
+<a href="https://www.linkedin.com/feed/?shareActive=true&text=I%20just%20completed%20the%20%22Introduction%20to%20GitHub%22%20GitHub%20Skills%20hands-on%20exercise!%20%F0%9F%8E%89%0A%0Ahttps%3A%2F%2Fgithub.com%2FHeHAims%2FPG-CMIS%0A%0A%23GitHubSkills%20%23OpenSource%20%23GitHubLearn" target="_blank" rel="noopener noreferrer">
+  <img src="https://img.shields.io/badge/Share%20on%20LinkedIn-0077b5?style=for-the-badge&logo=linkedin&logoColor=white" alt="Share on LinkedIn" />
+</a>
 
-**Before, not after. Most pass. People review the unclear cases.**
+### 🎯 What's Next?
+
+**Keep the momentum going!**
+
+[![](https://img.shields.io/badge/Return%20to%20Exercise-%E2%86%92-1f883d?style=for-the-badge&logo=github&labelColor=197935)](https://github.com/HeHAims/PG-CMIS/issues/2)
+[![GitHub Skills](https://img.shields.io/badge/Explore%20GitHub%20Skills-000000?style=for-the-badge&logo=github&logoColor=white)](https://learn.github.com/skills))
+
+*There's no better way to learn than building things!* 🚀
+
+</div>
+
+---
+
+&copy; 2025 GitHub &bull; [Code of Conduct](https://www.contributor-covenant.org/version/2/1/code_of_conduct/code_of_conduct.md) &bull; [MIT License](https://gh.io/mit)
 
